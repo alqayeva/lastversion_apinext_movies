@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-bebas: var(--font-bebas), sans-serif;
+  --font-dm-sans: var(--font-dm-sans), sans-serif;
+  
+  /* Custom colors */
+  --color-movie-dark: #0f0f1a;
+  --color-movie-card: #1a1a2e;
+  --color-movie-accent: #e50914;
+  --color-movie-gold: #fbbf24;
+  
+  /* Custom animations */
+  --animate-scroll: scroll 30s linear infinite;
+  --animate-pulse-dot: pulse-dot 2s infinite;
+  --animate-pulse-slow: pulse-slow 4s ease-in-out infinite;
+  --animate-gradient-shift: gradient-shift 8s ease infinite;
+  --animate-shimmer: shimmer 2s infinite;
+}
+
+@utility font-bebas {
+  font-family: var(--font-bebas);
+}
+
+@utility font-dm-sans {
+  font-family: var(--font-dm-sans);
+}
+
+@utility bg-movie-dark {
+  background-color: var(--color-movie-dark);
+}
+
+@utility bg-movie-card {
+  background-color: var(--color-movie-card);
+}
+
+@utility text-movie-accent {
+  color: var(--color-movie-accent);
+}
+
+@utility text-movie-gold {
+  color: var(--color-movie-gold);
+}
+
+@utility animate-scroll {
+  animation: scroll 30s linear infinite;
+}
+
+@utility animate-pulse-dot {
+  animation: pulse-dot 2s infinite;
+}
+
+@utility animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+@utility animate-gradient-shift {
+  animation: gradient-shift 8s ease infinite;
+  background-size: 200% 200%;
+}
+
+@utility animate-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.8); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.1; transform: scale(1); }
+  50% { opacity: 0.2; transform: scale(1.1); }
+}
+@utility perspective-1000 {
+  perspective: 1000px;
+}
+
+@utility animate-tilt {
+  animation: tilt 10s infinite linear;
+}
+
+@keyframes tilt {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(1deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-1deg); }
+}
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
